@@ -1,0 +1,262 @@
+[
+  {
+    "id": "post-1",
+    "category": "Technology",
+    "date": "October 15, 2023",
+    "title": "Tech Giants Announce New Product Line",
+    "description": "Explore the latest innovations from tech industry leaders, unveiling new products that promise to transform the digital landscape.",
+    "stats": [
+      { "type": "likes",    "count": "24.5k" },
+      { "type": "comments", "count": 50 },
+      { "type": "shares",   "count": 20 }
+    ],
+    "author": { "name": "John Techson", "avatarKey": "person1" }
+  },
+  {
+    "id": "post-2",
+    "category": "Technology",
+    "date": "October 11, 2023",
+    "title": "The Future of Autonomous Vehicles",
+    "description": "An in-depth analysis of the rapid advancements in autonomous vehicle technology and their impact on transportation.",
+    "stats": [
+      { "type": "likes",    "count": "32k" },
+      { "type": "comments", "count": 72 },
+      { "type": "shares",   "count": 18 }
+    ],
+    "author": { "name": "Sarah Ethicist", "avatarKey": "person2" }
+  },
+  {
+    "id": "post-3",
+    "category": "Technology",
+    "date": "December 10, 2023",
+    "title": "Tech Startups Secure Record Funding",
+    "description": "An overview of the recent surge in funding for tech startups, shaping the entrepreneurial landscape.",
+    "stats": [
+      { "type": "likes",    "count": "20k" },
+      { "type": "comments", "count": 31 },
+      { "type": "shares",   "count": 12 }
+    ],
+    "author": { "name": "Astronomer X", "avatarKey": "person3" }
+  },
+  {
+    "id": "post-4",
+    "category": "Technology",
+    "date": "November 5, 2023",
+    "title": "AI Is Reshaping Software Development",
+    "description": "How artificial intelligence tools are changing the way engineers write, test, and ship code at scale.",
+    "stats": [
+      { "type": "likes",    "count": "18.2k" },
+      { "type": "comments", "count": 44 },
+      { "type": "shares",   "count": 9 }
+    ],
+    "author": { "name": "John Techson", "avatarKey": "person1" }
+  },
+  {
+    "id": "post-5",
+    "category": "Politics",
+    "date": "October 20, 2023",
+    "title": "Global Leaders Meet at Climate Summit",
+    "description": "World leaders gather to discuss urgent climate policies and international cooperation strategies.",
+    "stats": [
+      { "type": "likes",    "count": "15k" },
+      { "type": "comments", "count": 88 },
+      { "type": "shares",   "count": 34 }
+    ],
+    "author": { "name": "Maria Lopez", "avatarKey": "person2" }
+  },
+  {
+    "id": "post-6",
+    "category": "Politics",
+    "date": "November 3, 2023",
+    "title": "New Trade Agreements on the Horizon",
+    "description": "A breakdown of the proposed multilateral trade agreements and their potential economic impact.",
+    "stats": [
+      { "type": "likes",    "count": "9.1k" },
+      { "type": "comments", "count": 40 },
+      { "type": "shares",   "count": 11 }
+    ],
+    "author": { "name": "Daniel Grant", "avatarKey": "person3" }
+  },
+  {
+    "id": "post-7",
+    "category": "Politics",
+    "date": "December 1, 2023",
+    "title": "Election Season: What to Expect",
+    "description": "An analytical look at upcoming global elections and the political forces at play.",
+    "stats": [
+      { "type": "likes",    "count": "11k" },
+      { "type": "comments", "count": 63 },
+      { "type": "shares",   "count": 22 }
+    ],
+    "author": { "name": "Maria Lopez", "avatarKey": "person1" }
+  },
+  {
+    "id": "post-8",
+    "category": "Politics",
+    "date": "October 28, 2023",
+    "title": "The Rise of Independent Candidates",
+    "description": "Independent politicians are gaining momentum across the world — what does this mean for democracy?",
+    "stats": [
+      { "type": "likes",    "count": "7.8k" },
+      { "type": "comments", "count": 29 },
+      { "type": "shares",   "count": 8 }
+    ],
+    "author": { "name": "Daniel Grant", "avatarKey": "person2" }
+  },
+  {
+    "id": "post-9",
+    "category": "Health",
+    "date": "October 18, 2023",
+    "title": "Breakthrough in Cancer Research",
+    "description": "Scientists announce a major milestone in cancer treatment with a new immunotherapy approach showing remarkable results.",
+    "stats": [
+      { "type": "likes",    "count": "41k" },
+      { "type": "comments", "count": 120 },
+      { "type": "shares",   "count": 67 }
+    ],
+    "author": { "name": "Dr. Priya Nair", "avatarKey": "person2" }
+  },
+  {
+    "id": "post-10",
+    "category": "Health",
+    "date": "November 14, 2023",
+    "title": "Mental Health in the Digital Age",
+    "description": "Exploring the growing mental health crisis amplified by social media and excessive screen time.",
+    "stats": [
+      { "type": "likes",    "count": "28k" },
+      { "type": "comments", "count": 95 },
+      { "type": "shares",   "count": 43 }
+    ],
+    "author": { "name": "Dr. Priya Nair", "avatarKey": "person3" }
+  },
+  {
+    "id": "post-11",
+    "category": "Health",
+    "date": "December 7, 2023",
+    "title": "The Science of Sleep Optimization",
+    "description": "New research reveals how quality sleep directly impacts cognitive performance, immunity, and longevity.",
+    "stats": [
+      { "type": "likes",    "count": "19k" },
+      { "type": "comments", "count": 54 },
+      { "type": "shares",   "count": 31 }
+    ],
+    "author": { "name": "Alex Rowe", "avatarKey": "person1" }
+  },
+  {
+    "id": "post-12",
+    "category": "Health",
+    "date": "November 28, 2023",
+    "title": "Plant-Based Diets: Benefits and Myths",
+    "description": "Nutritional experts weigh in on the growing trend of plant-based eating and separate fact from fiction.",
+    "stats": [
+      { "type": "likes",    "count": "22k" },
+      { "type": "comments", "count": 77 },
+      { "type": "shares",   "count": 25 }
+    ],
+    "author": { "name": "Alex Rowe", "avatarKey": "person2" }
+  },
+  {
+    "id": "post-13",
+    "category": "Environment",
+    "date": "October 22, 2023",
+    "title": "Arctic Ice Melting at Record Rate",
+    "description": "New satellite data confirms accelerating Arctic ice loss, raising urgent alarms among climate scientists.",
+    "stats": [
+      { "type": "likes",    "count": "35k" },
+      { "type": "comments", "count": 102 },
+      { "type": "shares",   "count": 58 }
+    ],
+    "author": { "name": "Lena Green", "avatarKey": "person3" }
+  },
+  {
+    "id": "post-14",
+    "category": "Environment",
+    "date": "November 9, 2023",
+    "title": "Renewable Energy Surpasses Coal for First Time",
+    "description": "For the first time in history, renewable energy sources generated more electricity globally than coal.",
+    "stats": [
+      { "type": "likes",    "count": "29k" },
+      { "type": "comments", "count": 86 },
+      { "type": "shares",   "count": 47 }
+    ],
+    "author": { "name": "Lena Green", "avatarKey": "person1" }
+  },
+  {
+    "id": "post-15",
+    "category": "Environment",
+    "date": "December 3, 2023",
+    "title": "Ocean Cleanup Projects Show Progress",
+    "description": "Major ocean cleanup initiatives report significant reductions in plastic waste across the Pacific.",
+    "stats": [
+      { "type": "likes",    "count": "17k" },
+      { "type": "comments", "count": 41 },
+      { "type": "shares",   "count": 19 }
+    ],
+    "author": { "name": "Carlos Vidal", "avatarKey": "person2" }
+  },
+  {
+    "id": "post-16",
+    "category": "Environment",
+    "date": "November 20, 2023",
+    "title": "Urban Forests: Cities Go Green",
+    "description": "How major cities are integrating green spaces and urban forests to combat pollution and improve wellbeing.",
+    "stats": [
+      { "type": "likes",    "count": "13k" },
+      { "type": "comments", "count": 33 },
+      { "type": "shares",   "count": 14 }
+    ],
+    "author": { "name": "Carlos Vidal", "avatarKey": "person3" }
+  },
+  {
+    "id": "post-17",
+    "category": "Sports",
+    "date": "October 30, 2023",
+    "title": "World Cup 2026: Preview and Predictions",
+    "description": "A comprehensive preview of the upcoming FIFA World Cup with expert predictions and team analyses.",
+    "stats": [
+      { "type": "likes",    "count": "52k" },
+      { "type": "comments", "count": 214 },
+      { "type": "shares",   "count": 89 }
+    ],
+    "author": { "name": "Marco Silva", "avatarKey": "person1" }
+  },
+  {
+    "id": "post-18",
+    "category": "Sports",
+    "date": "November 17, 2023",
+    "title": "The Rise of Women's Football",
+    "description": "Women's football is experiencing unprecedented growth in viewership, investment, and global recognition.",
+    "stats": [
+      { "type": "likes",    "count": "38k" },
+      { "type": "comments", "count": 143 },
+      { "type": "shares",   "count": 61 }
+    ],
+    "author": { "name": "Jana Kim", "avatarKey": "person2" }
+  },
+  {
+    "id": "post-19",
+    "category": "Sports",
+    "date": "December 5, 2023",
+    "title": "NBA Season Preview: Teams to Watch",
+    "description": "Breaking down the strongest contenders and dark horses heading into the most anticipated NBA season in years.",
+    "stats": [
+      { "type": "likes",    "count": "44k" },
+      { "type": "comments", "count": 178 },
+      { "type": "shares",   "count": 73 }
+    ],
+    "author": { "name": "Marco Silva", "avatarKey": "person3" }
+  },
+  {
+    "id": "post-20",
+    "category": "Sports",
+    "date": "November 25, 2023",
+    "title": "Esports Breaks Into the Mainstream",
+    "description": "Competitive gaming revenues cross $2 billion as esports cements itself as a major global entertainment industry.",
+    "stats": [
+      { "type": "likes",    "count": "27k" },
+      { "type": "comments", "count": 98 },
+      { "type": "shares",   "count": 42 }
+    ],
+    "author": { "name": "Jana Kim", "avatarKey": "person1" }
+  }
+]
